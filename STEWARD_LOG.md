@@ -26,3 +26,4 @@ One entry per UTC day: pull requests the Steward opened and merged across my rep
 - **2026-11-21** - opened 0, merged 14; 0 awaiting review or CI.
 - **2026-11-22** - opened 0, merged 0; 15 awaiting review or CI.
 - **2026-11-23** - opened 0, merged 0; 15 awaiting review or CI.
+- **2026-12-01** - opened 0, merged 0; 0 awaiting review or CI.
